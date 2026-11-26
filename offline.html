@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0D0F12" />
+    <title>Sin conexión — Factory Grill & Burger Lab</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        background: #0D0F12;
+        color: #F3F4F6;
+        font-family: 'Inter', system-ui, sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        text-align: center;
+        padding: 2rem;
+      }
+      .container { max-width: 500px; }
+      .logo {
+        font-size: 3rem;
+        font-weight: 800;
+        color: #F59E0B;
+        letter-spacing: 0.05em;
+        margin-bottom: 1rem;
+        font-family: 'Oswald', sans-serif;
+      }
+      .flame { font-size: 4rem; margin-bottom: 1rem; }
+      h1 { font-size: 1.5rem; margin-bottom: 0.5rem; font-family: 'Oswald', sans-serif; }
+      p { color: #9CA3AF; line-height: 1.6; margin-bottom: 2rem; }
+      .btn {
+        display: inline-block;
+        background: #F59E0B;
+        color: #0D0F12;
+        padding: 0.75rem 2rem;
+        border-radius: 0.5rem;
+        text-decoration: none;
+        font-weight: 600;
+        transition: background 0.2s;
+      }
+      .btn:hover { background: #FBBF24; }
+      .footer { margin-top: 3rem; color: #6B7280; font-size: 0.875rem; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="flame">🔥</div>
+      <div class="logo">FACTORY GRILL</div>
+      <h1>Sin conexión a internet</h1>
+      <p>
+        La parrilla sigue encendida. Tus pedidos se guardan localmente y se
+        sincronizarán automáticamente cuando recuperes la conexión.
+      </p>
+      <a href="./" class="btn">Reintentar conexión</a>
+      <div class="footer">
+        Factory Grill & Burger Lab — La Paz, Bolivia<br />
+        Sucursales: Sopocachi · Calacoto
+      </div>
+    </div>
+  </body>
+</html>
